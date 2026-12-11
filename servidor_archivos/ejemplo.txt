@@ -1,0 +1,2 @@
+Archivo de texto de ejemplo para MiniFTP.
+Se utiliza para comprobar el listado y la descarga de archivos.
